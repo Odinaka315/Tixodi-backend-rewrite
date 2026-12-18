@@ -1,0 +1,33 @@
+{% extends "emails/base.html" %}
+
+{% block title %}Verify Your Email{% endblock %}
+
+{% block content %}
+    <h2>Verify your email address</h2>
+
+    <p>Hello {{ user.first_name }},</p>
+
+    <p>
+        Thank you for registering. Please verify your email address
+        to activate your account.
+    </p>
+
+    <p style="text-align: center; margin: 30px 0;">
+        <a href="{{ verification_url }}"
+           style="
+               display: inline-block;
+               padding: 12px 24px;
+               background-color: #2563eb;
+               color: #ffffff;
+               text-decoration: none;
+               border-radius: 5px;
+           ">
+            Verify Email
+        </a>
+    </p>
+
+    <p>If the button doesn't work, copy this link into your browser:</p>
+    <p>{{ verification_url }}</p>
+
+    <p>If you didn't create an account, you can ignore this email.</p>
+{% endblock %}

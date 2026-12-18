@@ -1,0 +1,9 @@
+Hello {{ user.first_name }},
+
+Thank you for registering.
+
+Please verify your email address using the link below:
+
+{{ verification_url }}
+
+If you didn't create an account, you can ignore this email.

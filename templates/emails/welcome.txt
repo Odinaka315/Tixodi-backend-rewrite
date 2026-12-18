@@ -1,0 +1,7 @@
+Hello {{ user.first_name }},
+
+Your email has been successfully verified.
+
+Your account is now ready to use.
+
+Visit {{ FRONTEND_URL }} to get started.

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Ticketing App{% endblock %}</title>
+</head>
+
+<body style="
+    margin: 0;
+    padding: 30px 15px;
+    background-color: #f4f6f8;
+    font-family: Arial, sans-serif;
+    color: #333333;
+">
+
+    <div style="
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 8px;
+        overflow: hidden;
+    ">
+
+        <div style="
+            padding: 25px;
+            background-color: #111827;
+            color: #ffffff;
+            text-align: center;
+        ">
+            <h2 style="margin: 0;">Ticketing App</h2>
+        </div>
+
+        <div style="padding: 30px;">
+            {% block content %}{% endblock %}
+        </div>
+
+        <div style="
+            padding: 20px;
+            background-color: #f9fafb;
+            color: #6b7280;
+            text-align: center;
+            font-size: 12px;
+        ">
+            <p>This is an automated message. Please do not reply.</p>
+            <p>&copy; {% now "Y" %} Ticketing App. All rights reserved.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
